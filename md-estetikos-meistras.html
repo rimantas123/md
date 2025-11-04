@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M.D Estetikos Meistras – Automobilių poliravimas, nano dangos, detailing</title>
+  <meta name="description" content="Automobilių poliravimas, nano (keraminės, grafeno, kvarco) dangos, cheminis salono valymas, žibintų poliravimas, ozonavimas ir pilnas auto detailing. Registracija telefonu arba žinute.">
+  <style>
+    :root{
+      --bg:#0f1115;
+      --card:#151923;
+      --txt:#e8edf4;
+      --muted:#9aa4b2;
+      --acc:#4cc9f0;
+      --acc2:#67e8a7;
+      --stroke:#2a3240;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:radial-gradient(1200px 600px at 80% -20%,rgba(103,232,167,.15),transparent),linear-gradient(180deg,#0d1016,#0b0e13 60%,#0d1016);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+    a{color:var(--acc);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .navbar{position:sticky;top:0;background:rgba(15,17,21,.6);backdrop-filter:blur(10px);border-bottom:1px solid var(--stroke);z-index:50}
+    .nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+    .brand .logo{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--acc2),var(--acc));color:#0b0f14;font-weight:900;box-shadow:var(--shadow)}
+    .nav-links a{margin-left:18px;color:var(--muted)}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0b0f14;font-weight:700;box-shadow:var(--shadow)}
+    .btn.secondary{background:#1d2330;color:var(--txt);border:1px solid var(--stroke);font-weight:600}
+    .btn.block{display:block;text-align:center}
+    .hero{padding:70px 0 40px;border-bottom:1px solid var(--stroke)}
+    .hero h1{font-size:42px;line-height:1.1;margin:12px 0}
+    .hero p{color:var(--muted);font-size:18px;max-width:760px}
+    .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .card{background:var(--card);border:1px solid var(--stroke);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .card h3{margin:8px 0 6px;font-size:18px}
+    .card p{margin:0;color:var(--muted)}
+    .section{padding:50px 0;border-bottom:1px solid var(--stroke)}
+    .section h2{margin:0 0 14px}
+    .list{margin:0;padding-left:18px;color:var(--muted)}
+    .badge{display:inline-block;background:#1b2130;border:1px solid var(--stroke);color:var(--txt);padding:6px 10px;border-radius:999px;font-size:13px;margin:4px 6px 0 0}
+    .columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .faq details{background:var(--card);border:1px solid var(--stroke);border-radius:var(--radius);padding:14px;margin-bottom:10px}
+    .faq summary{cursor:pointer;font-weight:700}
+    .contact{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--stroke);background:#111522;color:var(--txt)}
+    footer{padding:30px 0;color:var(--muted)}
+    @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}.columns,.contact{grid-template-columns:1fr} .hero h1{font-size:34px}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-row">
+      <div class="brand">
+        <div class="logo">MD</div>
+        <div>M.D Estetikos Meistras</div>
+      </div>
+      <nav class="nav-links">
+        <a href="#paslaugos">Paslaugos</a>
+        <a href="#paketai">Paketai</a>
+        <a href="#procesas">Procesas</a>
+        <a href="#duk">DUK</a>
+        <a href="#kontaktai" class="btn">Registracija</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <span class="badge">Auto Detailing • Poliravimas • Nano dangos</span>
+    <h1>Profesionalus automobilių poliravimas ir <br/>ilgaamžės nano dangos</h1>
+    <p>Atkuriame blizgesį, pašaliname smulkius įbrėžimus ir ilgai saugome kėbulą nuo aplinkos poveikio. Siūlome
+      keramines, grafeno ir kvarco dangas, pilną eksterjero ir salono detailing’ą, žibintų poliravimą, ozonavimą ir daugiau.
+      Darbo laiko ir adreso čia neteikiame – registracija telefonu arba žinute.</p>
+    <div class="cta">
+      <a href="#kontaktai" class="btn">Skambinti: +370 602 10550</a>
+      <a href="#paslaugos" class="btn secondary">Peržiūrėti paslaugas</a>
+    </div>
+  </section>
+
+  <section id="paslaugos" class="section container">
+    <h2>Paslaugos</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Automobilių poliravimas (1–3 žingsniai)</h3>
+        <p>Dažų defektų korekcija: oksidacija, smulkūs įbrėžimai, hologramos. Parenkame 1–3 etapų poliravimą pagal lako būklę ir saugiai išgauname <strong>veidrodinį blizgesį</strong>.</p>
+      </div>
+      <div class="card">
+        <h3>Nano / keraminės / grafeno / kvarco dangos</h3>
+        <p>Ilgaamžė apsauga nuo UV, chemijos ir purvo. Hidrofobinis efektas, lengvesnė priežiūra. Siūlome 12–60 mėn. sprendimus priklausomai nuo paketo.</p>
+      </div>
+      <div class="card">
+        <h3>Žibintų poliravimas ir apsauga</h3>
+        <p>Atstatome skaidrumą ir šviesos sklaidą. Po poliravimo dengiamas UV atsparus sandariklis arba keraminė danga.</p>
+      </div>
+      <div class="card">
+        <h3>Cheminis salono valymas</h3>
+        <p>Audinių, odos, alcantaros giluminis valymas. Odos maitinimas, apsauginės dangos sėdynėms, plastikų atnaujinimas.</p>
+      </div>
+      <div class="card">
+        <h3>Ozonavimas</h3>
+        <p>Nešvaraus oro, pelėsių ir kvapų šalinimas salone. Rekomenduojama po cheminio valymo ar rūkymo kvapų eliminavimui.</p>
+      </div>
+      <div class="card">
+        <h3>Dekontaminacija ir paruošimas</h3>
+        <p>Geležies, dervų/bitumo nuėmimas, moliavimo (clay) darbai, saugus dviejų kibirų plovimas, ratlankių ir arkų valymas – tobulas pagrindas poliravimui ar dangai.</p>
+      </div>
+      <div class="card">
+        <h3>Stiklų, ratlankių ir plastiko dangos</h3>
+        <p>Hidrofobinės stiklų dangos (geresnis matomumas lietuje), karščiui atsparios ratlankių dangos, išorės plastikų atnaujinimas.</p>
+      </div>
+      <div class="card">
+        <h3>Variklio skyriaus tvarkymas</h3>
+        <p>Saugus užpurškimas, nuriebalinimas ir konservavimas – švaru ir tvarkinga, be agresyvių vandens procedūrų.</p>
+      </div>
+      <div class="card">
+        <h3>Profesionali konsultacija</h3>
+        <p>Įvertiname automobilio būklę, pateikiame aiškų darbų planą ir rekomendaciją, kuri danga geriausiai tinka jūsų naudojimui.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="paketai" class="section container">
+    <h2>Populiariausi paketai</h2>
+    <div class="columns">
+      <div class="card">
+        <h3>„Blizgesio atkūrimas“</h3>
+        <ul class="list">
+          <li>1–2 žingsnių kėbulo poliravimas</li>
+          <li>Dekontaminacija ir moliavimo darbai</li>
+          <li>Sintetinės apsaugos sluoksnis (iki 6 mėn.)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>„Keraminė apsauga“</h3>
+        <ul class="list">
+          <li>2–3 žingsnių poliravimas (pagal būklę)</li>
+          <li>Keraminė/kvarco danga (12–36 mėn.)</li>
+          <li>Stiklų bei ratlankių dangos – pagal poreikį</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>„Grafeno Premium“</h3>
+        <ul class="list">
+          <li>Pilnas korekcinis poliravimas</li>
+          <li>Grafeno danga (iki 60 mėn.)</li>
+          <li>Salono valymas + ozonavimas</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>„Švarus salonas“</h3>
+        <ul class="list">
+          <li>Cheminis viso salono valymas</li>
+          <li>Odos maitinimas / audinių impregnacija</li>
+          <li>Ozonavimas kvapų šalinimui</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted" style="color:var(--muted);margin-top:8px">Kiekvienas automobilis skirtingas – galutinis darbų planas ir trukmė derinama po apžiūros.</p>
+  </section>
+
+  <section id="procesas" class="section container">
+    <h2>Kaip dirbame</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Apžiūra</h3><p>Būklės įvertinimas, lako storio matavimas, individualus pasiūlymas.</p></div>
+      <div class="card"><h3>2. Paruošimas</h3><p>Plovimas be įbrėžimų, geležies/dervos nuėmimas, moliavimo darbai.</p></div>
+      <div class="card"><h3>3. Poliravimas</h3><p>1–3 etapų korekcija su saugiomis pastomis ir padais.</p></div>
+      <div class="card"><h3>4. Apsauga</h3><p>Parinkta nano/keraminė/grafeno danga arba kitas sandariklis.</p></div>
+      <div class="card"><h3>5. Patikra</h3><p>Šviesų testas, defektų tikrinimas, rekomendacijos priežiūrai.</p></div>
+      <div class="card"><h3>6. Perdavimo akimirka</h3><p>Trumpa priežiūros atmintinė ir, jei pageidaujate, periodinis priminimas atnaujinimui.</p></div>
+    </div>
+  </section>
+
+  <section id="duk" class="section container faq">
+    <h2>Dažniausiai užduodami klausimai</h2>
+    <details>
+      <summary>Kuo skiriasi keraminė, grafeno ir kvarco danga?</summary>
+      <p>Visos – ilgaamžės nano dangos. Kvarco/keraminės suteikia kietą, hidrofobinį barjerą (12–36 mėn.). Grafeno formulės papildomai pasižymi didesniu cheminių medžiagų ir šilumos atsparumu – jos ilgiau išlaiko efektą (iki ~60 mėn., priklausomai nuo priežiūros).</p>
+    </details>
+    <details>
+      <summary>Ar poliravimas pavojingas lakui?</summary>
+      <p>Dirbame su matuojamu lako storiu ir saugiomis pastomis. Tikslas – pašalinti mažiausią įmanomą lako sluoksnį išgaunant didžiausią estetinį rezultatą.</p>
+    </details>
+    <details>
+      <summary>Kiek laiko trunka darbai?</summary>
+      <p>Priklauso nuo automobilio dydžio ir būklės. Po apžiūros pateikiame tikslų grafiką. Darbo laiko čia nenurodome – dėl vietos ir laiko susitariame registracijos metu.</p>
+    </details>
+    <details>
+      <summary>Kaip prižiūrėti automobilį po dangos?</summary>
+      <p>Rekomenduojame švelnų dviejų kibirų plovimą, pH neutralią chemiją, periodinį hidrofobinio sluoksnio atnaujinimą. Suteikiame trumpą rašytinę atmintinę.</p>
+    </details>
+  </section>
+
+  <section id="kontaktai" class="section container">
+    <h2>Registracija ir kontaktai</h2>
+    <div class="contact">
+      <div class="card">
+        <p><strong>Skambinkite arba parašykite:</strong></p>
+        <p><a class="btn" href="tel:+37060210550">+370 602 10550</a></p>
+        <p><a class="btn secondary" href="sms:+37060210550">Siųsti SMS</a></p>
+        <p style="color:var(--muted)">Taip pat galima rašyti asmeninę žinutę per „Facebook Messenger“.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+          <a class="btn secondary" href="https://m.me/" target="_blank" rel="noopener">Messenger</a>
+        </div>
+      </div>
+      <div class="card">
+        <form onsubmit="event.preventDefault(); alert('Ačiū! Žinutė išsiųsta. (Forma demonstracinė)')">
+          <label>Vardas</label>
+          <input type="text" required placeholder="Jūsų vardas" />
+          <label style="margin-top:8px;display:block">Telefonas</label>
+          <input type="tel" required placeholder="+370..." />
+          <label style="margin-top:8px;display:block">Žinutė</label>
+          <textarea rows="5" placeholder="Trumpai aprašykite norimus darbus"></textarea>
+          <button class="btn block" style="margin-top:10px">Siųsti užklausą</button>
+          <p style="color:var(--muted);font-size:13px;margin-top:10px">* Forma be serverio – pritaikyta „no‑code“ ar el. pašto integracijai.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap">
+        <div>© <span id="y"></span> M.D Estetikos Meistras. Visos teisės saugomos.</div>
+        <div>Privatumo nuostatos • Slapukų politika</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
